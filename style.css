@@ -1,0 +1,88 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Background */
+body {
+  background: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main container */
+.main-container {
+  width: 90%;
+  max-width: 500px;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Title */
+.title {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #333;
+}
+
+/* Question */
+#question {
+  margin-bottom: 20px;
+  font-size: 18px;
+  color: #444;
+}
+
+/* Options */
+#options {
+  margin-bottom: 20px;
+}
+
+.option {
+  display: block;
+  padding: 10px;
+  border: 1px solid #ccc;
+  margin: 8px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: left;
+  transition: 0.2s;
+}
+
+.option:hover {
+  background: #f1f1f1;
+}
+
+.option input {
+  margin-right: 10px;
+}
+
+/* Next button */
+#nextBtn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  background: #007bff;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#nextBtn:hover {
+  background: #005fcc;
+}
+
+/* Result */
+#result {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #222;
+}
